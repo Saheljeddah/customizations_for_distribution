@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include customizations_distribution *.css
+recursive-include customizations_distribution *.csv
+recursive-include customizations_distribution *.html
+recursive-include customizations_distribution *.ico
+recursive-include customizations_distribution *.js
+recursive-include customizations_distribution *.json
+recursive-include customizations_distribution *.md
+recursive-include customizations_distribution *.png
+recursive-include customizations_distribution *.py
+recursive-include customizations_distribution *.svg
+recursive-include customizations_distribution *.txt
+recursive-exclude customizations_distribution *.pyc
