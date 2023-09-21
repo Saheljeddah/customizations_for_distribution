@@ -567,6 +567,7 @@
    "creation": "2023-09-19 11:24:15.436339",
    "default_value": null,
    "doc_type": "Sales Invoice",
+   "in_standard_filter":1,
    "docstatus": 0,
    "doctype_or_field": "DocField",
    "field_name": "cost_center",
